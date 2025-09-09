@@ -1,0 +1,5 @@
+1id,nombre,descripcion,archivo_genoma
+E001,Cáncer de pulmón,Mutación asociada a carcinoma,pulmon.fasta
+E002,Leucemia,Mutación asociada a leucemia,leucemia.fasta
+E003,VirusX,Genoma ficticio,data/enfermedades/virusx.fasta
+p004,sida,malo,data/enfermedades/sida/.fasta

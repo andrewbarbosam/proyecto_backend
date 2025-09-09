@@ -1,0 +1,4 @@
+id,nombre,edad,genero,archivo_genoma
+P001,Juan Perez,45,M,pacientes_fasta/P001.fasta
+P002,Ana Gómez,38,F,pacientes_fasta/P002.fasta
+P003,Pedro Lopez,30,m,pacientes_fasta/P003.fasta

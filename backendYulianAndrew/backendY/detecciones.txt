@@ -1,0 +1,4 @@
+id_paciente,id_enfermedad,resultado,fecha
+P001,E001,POSITIVO,2025-09-06
+P002,E002,NEGATIVO,2025-09-06
+P001,E001,POSITIVO,2025-09-08

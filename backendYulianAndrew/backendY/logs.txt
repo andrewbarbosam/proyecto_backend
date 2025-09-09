@@ -1,0 +1,23 @@
+[2025-09-08T10:16:01.648676] Servidor iniciado en puerto: 5000
+[2025-09-08T10:16:28.340889700] Cliente #1 conectado desde /127.0.0.1:63678
+[2025-09-08T10:18:42.492165500] Cliente #1 desconectado.
+[2025-09-08T10:23:06.318986100] Cliente #2 conectado desde /127.0.0.1:51379
+[2025-09-08T10:32:52.197859800] Cliente #2 desconectado.
+[2025-09-08T10:36:06.105140300] Cliente #3 conectado desde /127.0.0.1:62697
+[2025-09-08T10:43:16.781985] Error con cliente #3: Connection reset
+[2025-09-08T10:43:16.785383] Cliente #3 desconectado.
+[2025-09-08T10:43:19.276677500] Error crítico del servidor: Address already in use: bind
+[2025-09-08T10:43:23.192570300] Servidor iniciado en puerto: 5000
+[2025-09-08T10:43:42.838841200] Cliente #1 conectado desde /127.0.0.1:63189
+[2025-09-08T10:44:04.125974600] Error con cliente #1: Connection reset
+[2025-09-08T10:44:04.127974300] Cliente #1 desconectado.
+[2025-09-08T10:44:15.260247400] Servidor iniciado en puerto: 5000
+[2025-09-08T10:44:19.836014800] Cliente #1 conectado desde /127.0.0.1:63233
+[2025-09-08T10:45:04.905969] Error con cliente #1: Connection reset
+[2025-09-08T10:45:04.907965900] Cliente #1 desconectado.
+[2025-09-08T10:45:10.917615400] Servidor iniciado en puerto: 5000
+[2025-09-08T10:45:15.063056700] Cliente #1 conectado desde /127.0.0.1:63285
+[2025-09-08T10:51:23.908811800] Error con cliente #1: Connection reset
+[2025-09-08T10:51:23.910100900] Cliente #1 desconectado.
+[2025-09-08T19:32:44.514030300] Servidor iniciado en puerto: 5000
+[2025-09-08T19:33:04.091901700] Cliente #1 conectado desde /127.0.0.1:62914
